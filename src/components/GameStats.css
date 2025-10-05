@@ -1,0 +1,158 @@
+.game-stats {
+  margin-bottom: 30px;
+}
+
+.stats-header {
+  margin-bottom: 20px;
+}
+
+.game-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #c9d1d9;
+  margin: 0 0 10px 0;
+  text-align: center;
+}
+
+.current-user {
+  text-align: center;
+  color: #58a6ff;
+  font-size: 16px;
+  margin: 0;
+}
+
+.stats-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+}
+
+.stat-label {
+  color: #8b949e;
+  font-weight: 500;
+}
+
+.stat-value {
+  color: #39d353;
+  font-weight: 700;
+  font-size: 24px;
+}
+
+.game-message {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.game-over {
+  background-color: #da3633;
+  color: white;
+}
+
+.paused {
+  background-color: #58a6ff;
+  color: white;
+}
+
+.reset-button {
+  padding: 8px 16px;
+  background-color: white;
+  color: #da3633;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.reset-button:hover {
+  transform: scale(1.05);
+}
+
+.controls-info {
+  background-color: #161b22;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #30363d;
+}
+
+.controls-info h3 {
+  margin: 0 0 15px 0;
+  color: #c9d1d9;
+  font-size: 18px;
+}
+
+.controls-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.control-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.control-item kbd {
+  display: inline-block;
+  padding: 4px 8px;
+  background-color: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 4px;
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  color: #c9d1d9;
+  min-width: 28px;
+  text-align: center;
+}
+
+.control-item span {
+  color: #8b949e;
+  font-size: 14px;
+}
+
+.game-info {
+  background-color: #161b22;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #30363d;
+}
+
+.game-info p {
+  margin: 8px 0;
+  color: #8b949e;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .game-title {
+    font-size: 28px;
+  }
+
+  .stats-info {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .game-message {
+    flex-direction: column;
+    text-align: center;
+  }
+}

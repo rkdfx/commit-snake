@@ -1,0 +1,91 @@
+.contribution-board {
+  padding: 20px;
+  background-color: #0d1117;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+.board-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  width: fit-content;
+}
+
+.board-row {
+  display: flex;
+  gap: 3px;
+}
+
+.cell {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  transition: all 0.1s ease;
+}
+
+/* Contribution levels - GitHub style */
+.contribution-level-0 {
+  background-color: #161b22;
+  border: 1px solid #30363d;
+}
+
+.contribution-level-1 {
+  background-color: #0e4429;
+}
+
+.contribution-level-2 {
+  background-color: #006d32;
+}
+
+.contribution-level-3 {
+  background-color: #26a641;
+}
+
+.contribution-level-4 {
+  background-color: #39d353;
+}
+
+/* Snake styling - Blue color */
+.snake-head {
+  background-color: #4a90e2 !important;
+  border: 2px solid #357abd;
+  box-shadow: 0 0 10px rgba(74, 144, 226, 0.5);
+  animation: pulse 0.5s infinite alternate;
+}
+
+.snake-body {
+  background-color: #6fa8dc !important;
+  border: 1px solid #4a90e2;
+}
+
+/* Bomb styling - Red color */
+.bomb {
+  background-color: #e74c3c !important;
+  border: 2px solid #c0392b;
+  box-shadow: 0 0 10px rgba(231, 76, 60, 0.7);
+  animation: pulse 0.8s infinite alternate;
+  border-radius: 50%;
+}
+
+@keyframes pulse {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.1);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .cell {
+    width: 8px;
+    height: 8px;
+  }
+
+  .board-row,
+  .board-grid {
+    gap: 2px;
+  }
+}
